@@ -1,0 +1,20 @@
+{
+    "workbench.colorCustomizations": {
+        "commandCenter.border": "#e7e7e799",
+        "sash.hoverBorder": "#665c4e",
+        "statusBar.background": "#494238",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBarItem.hoverBackground": "#665c4e",
+        "statusBarItem.remoteBackground": "#494238",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "titleBar.activeBackground": "#494238",
+        "titleBar.activeForeground": "#e7e7e7",
+        "titleBar.inactiveBackground": "#49423899",
+        "titleBar.inactiveForeground": "#e7e7e799"
+    },
+    "peacock.color": "#494238",
+    "flutterTools.displayGetxContextMenu": false,
+    "flutterTools.displayMobxContextMenu": false,
+    "flutterTools.displayRiverpodContextMenu": false,
+    "flutterTools.displayModularContextMenu": false
+}
