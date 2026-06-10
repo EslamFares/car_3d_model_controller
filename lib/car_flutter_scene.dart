@@ -55,11 +55,11 @@ class CarFlutterSceneState extends State<CarFlutterScene> {
 
     EnvironmentMap.fromAssets(
       radianceImagePath: 'assets/little_paris_eiffel_tower.png',
-      irradianceImagePath: 'assets/little_paris_eiffel_tower_irradiance.png',
+      // irradianceImagePath: 'assets/little_paris_eiffel_tower_irradiance.png',
     ).then((environment) {
-      scene.environment.environmentMap = environment;
-      scene.environment.exposure = 2.0;
-      scene.environment.intensity = 2.0;
+      // scene.environment.environmentMap = environment;
+      // scene.environment.exposure = 2.0;
+      // scene.environment.intensity = 2.0;
     });
 
     Future.wait([loadModel]).then((_) {

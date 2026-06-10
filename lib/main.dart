@@ -1,5 +1,6 @@
-import 'package:car_show_3d/sport_car_3d_model_controller.dart';
 import 'package:flutter/material.dart';
+
+import 'car_flutter_scene.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,9 +17,9 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.blue)),
 
       // home: const HomeScreen(),
-      home: const SportCar3dModelController(),
-      // home: const Car3dModelController(),
-      // home: const CarFlutterScene(),
+      // home: const SportCar3dModelControllerScreen(),
+      // home: const Car3dObjViewScreen(),
+      home: const CarFlutterScene(),
     );
   }
 }
